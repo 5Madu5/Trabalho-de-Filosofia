@@ -1,0 +1,32 @@
+/* estilo.css */
+body {
+    font-family: Arial, sans-serif;
+    background: #add8e6; /* azul claro */
+    padding: 20px;
+    line-height: 1.6;
+    text-align: center;
+    }
+    
+    
+    h1 {
+    color: #222;
+    margin-bottom: 10px;
+    }
+    
+    
+    h2 {
+    margin-top: 20px;
+    color: #333;
+    }
+    
+    
+    p, ul {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+    }
+    
+    
+    ul {
+    margin-left: 20px;
+    }
